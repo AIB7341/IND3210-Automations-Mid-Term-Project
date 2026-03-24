@@ -1,4 +1,3 @@
-# IND3210-Automations-Mid-Term-Project
 # IND3210-Automation-Mid-Terrm-Project
 Automations Projects for Fischer Technic Mini Factory
 Factory 4.0 - Multiprocessing + Sorting Line + Pickup Station + Warehouse
